@@ -4,7 +4,7 @@
 
 - Họ tên: Trịnh Quốc Đạt; MSSV: 2A202603581.
 - Repo: https://github.com/Trinh-Quoc-Dat/K5-L34-Track3-DAY18-TrinhQuocDat-2A202603581-MemorySystems4Agent
-- Commit của code đã chạy: **chưa tạo được**. Môi trường hiện tại từ chối ghi `.git/index.lock`; thao tác tải code lên repo qua kết nối GitHub cũng bị kiểm duyệt tự động từ chối. Bảng và log bên dưới là kết quả của bản làm việc cục bộ, chưa phải bằng chứng của một commit trên GitHub.
+- Commit của code và log đã chạy: `e014ab95c0cadb591662a1863979eb5b15a2d39a`. Báo cáo được thêm ở commit `c52304c`; số liệu bên dưới lấy từ lần chạy cục bộ của đúng code đã commit và push lên repo.
 - Môi trường kiểm tra: Windows, Python 3.11.9; dùng interpreter của venv Lab11 đã có pytest 9.2.0 vì môi trường hiện tại không truy cập được PyPI để cài dependency theo `requirements.txt` (pytest 8.4.2). Core không gọi mạng hoặc API.
 - Từ root: `python lab/tools/check_frozen.py`; `python lab/tools/test_lab.py lab/tests/autograder -q`; `python lab/tools/test_lab.py lab/tests/student -q`; `python lab/src/benchmark.py`; `python lab/tools/test_lab.py -q`. Thay `python` bằng interpreter có pytest nếu cần. Log ở `lab/results/`.
 
@@ -52,4 +52,4 @@ Không làm B1 confidence threshold, B2 memory decay, B3 live mode: **0/10 bonus
 
 ## AI, nguồn tham khảo và khó khăn
 
-Sử dụng ChatGPT Codex để đọc yêu cầu, triển khai code, chẩn đoán test, chạy benchmark và soạn báo cáo. Tham khảo README, `docs/RULES.md`, `CHECKPOINTS.md`, `contracts.md`, `RUBRIC.md`, `SUBMISSION.md`, helper `vi_text.py` và test cố định của đề; không dùng lời giải bên ngoài. Các kết quả trong báo cáo được đối chiếu bằng test và hai lượt chạy benchmark cục bộ, không phải phép đo LLM thật hay hóa đơn API. Khó khăn môi trường: PyPI không phân giải DNS; interpreter hiện tại thiếu pytest, nên dùng venv Python 3.11 có sẵn. Việc commit/push còn bị chặn như đã ghi ở đầu báo cáo; cần nộp repo sau khi quyền ghi được mở và tự nộp link LMS.
+Sử dụng ChatGPT Codex để đọc yêu cầu, triển khai code, chẩn đoán test, chạy benchmark và soạn báo cáo. Tham khảo README, `docs/RULES.md`, `CHECKPOINTS.md`, `contracts.md`, `RUBRIC.md`, `SUBMISSION.md`, helper `vi_text.py` và test cố định của đề; không dùng lời giải bên ngoài. Các kết quả trong báo cáo được đối chiếu bằng test và hai lượt chạy benchmark cục bộ, không phải phép đo LLM thật hay hóa đơn API. Khó khăn môi trường: PyPI không phân giải DNS; interpreter hiện tại thiếu pytest, nên dùng venv Python 3.11 có sẵn. Code, log và báo cáo đã được push; chủ tài khoản tự nộp link repo trên LMS.
